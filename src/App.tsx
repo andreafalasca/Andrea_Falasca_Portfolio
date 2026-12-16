@@ -8,6 +8,7 @@ import Marquee from "@/components/Marquee";
 import About from "@/components/About";
 import Approach from "@/components/Approach";
 import Services from "@/components/Services";
+import Work from "@/components/Work";
 import Beyond from "@/components/Beyond";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -36,6 +37,7 @@ function Site() {
         <About />
         <Approach />
         <Services />
+        <Work />
         <Beyond />
         <Contact />
       </main>
